@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Martín Schwed</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #1a1f2e;
+      --slate:  #94a3b8;
+      --white:  #f8fafc;
+      --amber:  #f97316;
+      --muted:  #64748b;
+      --border: #2d3548;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      background: var(--navy);
+      color: var(--white);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    .card {
+      max-width: 520px;
+      width: 100%;
+    }
+
+    /* Accent bar */
+    .bar {
+      width: 36px;
+      height: 3px;
+      background: var(--amber);
+      border-radius: 2px;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 5vw, 2.4rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 0.4rem;
+    }
+
+    .role {
+      font-size: 0.95rem;
+      color: var(--amber);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 1.6rem;
+    }
+
+    .bio {
+      font-size: 1rem;
+      color: var(--slate);
+      line-height: 1.7;
+      margin-bottom: 2.4rem;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--white);
+      font-size: 0.95rem;
+      font-weight: 500;
+      padding: 0.75rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: transparent;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .link:hover {
+      border-color: var(--amber);
+      background: rgba(249, 115, 22, 0.06);
+    }
+
+    .link svg {
+      flex-shrink: 0;
+      opacity: 0.7;
+    }
+
+    .link:hover svg {
+      opacity: 1;
+    }
+
+    .link-label {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .link-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .arrow {
+      color: var(--muted);
+      font-size: 0.9rem;
+      transition: color 0.15s, transform 0.15s;
+    }
+
+    .link:hover .arrow {
+      color: var(--amber);
+      transform: translateX(2px);
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 1.5rem; justify-content: flex-start; padding-top: 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="bar"></div>
+
+  <h1>Martín Schwed</h1>
+  <p class="role">Geophysicist &amp; Capital Program Leader</p>
+
+  <p class="bio">
+    Geophysicist turned capital program strategist, currently directing strategic 
+    development for a multinational energy joint venture in the Americas — scoping 
+    and structuring programs up to $1B annually across subsurface, drilling, 
+    facilities, regulatory, and legal teams.
+  </p>
+  <p class="bio">
+    A decade-plus moving between technical and commercial roles taught me how to 
+    translate between disciplines and align people who don't naturally speak the 
+    same language — literally and figuratively. I've worked across the US, Latin 
+    America, and international joint-venture frameworks, in English, Spanish, and French.
+  </p>
+
+  <hr class="divider">
+
+  <nav class="links">
+    <a class="link" href="https://www.linkedin.com/in/mschwed/" target="_blank" rel="noopener">
+      <!-- LinkedIn icon -->
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="4"/>
+        <path d="M7 10v7M7 7v.01M12 10v7M12 13a3 3 0 0 1 6 0v4"/>
+      </svg>
+      <span class="link-label">
+        LinkedIn
+        <span class="link-sub">linkedin.com/in/mschwed</span>
+      </span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="mailto:martin@martinschwed.com">
+      <!-- Email icon -->
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+      </svg>
+      <span class="link-label">
+        Email
+        <span class="link-sub">martin@martinschwed.com</span>
+      </span>
+      <span class="arrow">→</span>
+    </a>
+  </nav>
+</div>
+
+<footer>Buenos Aires · 2026</footer>
+
+</body>
+</html>
